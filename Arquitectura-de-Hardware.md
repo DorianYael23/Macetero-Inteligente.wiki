@@ -19,7 +19,7 @@ Sensor ambiental que permite medir temperatura, humedad relativa, presión atmos
 Obtiene las condiciones ambientales alrededor de la planta. Se comunica con el ESP32 mediante el bus I2C.
 
 # Pantalla OLED
-<img width="640" height="640" alt="image" src="https://github.com/user-attachments/assets/9395874b-c2f1-4fcb-b1fd-731c8e5faf91" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/a19193a8-8efd-46d0-8321-56646ab20a57" />
 
 ## DESCRIPCIÓN
 Pantalla compacta de bajo consumo que permite mostrar información mediante gráficos y texto.
@@ -37,7 +37,7 @@ Sensor utilizado para determinar el nivel de humedad presente en la tierra.
 Permite conocer si la planta necesita agua. Su lectura será utilizada por el ESP32 para determinar estados como “Sediento” y activar o permitir el riego.
 
 # Relé
-<img width="640" height="427" alt="image" src="https://github.com/user-attachments/assets/840e6894-921a-4b37-bd6d-fcd325fc424a" />
+<img width="860" height="860" alt="image" src="https://github.com/user-attachments/assets/63dbd075-c6e0-4da6-97e3-06316bb4170e" />
 
 ## DESCRIPCIÓN
 Módulo electromecánico que funciona como un interruptor controlado eléctricamente por el ESP32.
@@ -46,7 +46,7 @@ Módulo electromecánico que funciona como un interruptor controlado eléctricam
 Permite que el ESP32 controle de manera segura el encendido y apagado de la bomba de agua, aislando el circuito de control del circuito de potencia.
 
 # Bomba de agua sumergible de 5 V
-<img width="560" height="560" alt="image" src="https://github.com/user-attachments/assets/4031cd8f-c936-42ad-9a3f-b7a1acee3fa1" />
+<img width="860" height="860" alt="image" src="https://github.com/user-attachments/assets/a43ea803-dd73-493e-89ec-70eec1c21179" />
 
 ## DESCRIPCIÓN
 Pequeña bomba eléctrica diseñada para impulsar agua.
