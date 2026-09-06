@@ -1,4 +1,5 @@
 # COMPONENTES DE HARDWARE
+Esta sección describe los sistemas físicos implementadas en el proyecto.
 # ESP 32
 <img width="860" height="538" alt="image" src="https://github.com/user-attachments/assets/be3171dd-ff7f-44b5-938b-38a754046612" />
 
